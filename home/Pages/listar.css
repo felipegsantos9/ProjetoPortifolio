@@ -5,42 +5,40 @@
 
 .scroll {
 	overflow-x: auto;
+	border-radius: 8px;
 }
 
 table {
 	width: 100%;
-	border-collapse: collapse;
+	border-collapse: separate;
+	border-spacing: 0;
 }
 
 th,
 td {
 	padding: 12px 14px;
 	text-align: left;
-	border-bottom: 1px solid #C6B6DD;
+	border-bottom: 1px solid #F1D6C2;
 }
 
 thead th {
-	background: #4B1F6F;
-	color: #F1EDF7;
+	background: #8A6F63;
+	color: #FDF7EB;
 	font-size: 14px;
 	letter-spacing: 1px;
 	text-transform: uppercase;
 }
 
-thead th:first-child {
-	border-top-left-radius: 8px;
-}
-
-thead th:last-child {
-	border-top-right-radius: 8px;
+tbody tr {
+	background: #FDF7EB;
 }
 
 tbody tr:hover {
-	background: #FFFFFF;
+	background: #F8E3D8;
 }
 
 td.vazio {
 	text-align: center;
 	font-style: italic;
-	color: #6B5A85;
+	color: #A17B55;
 }

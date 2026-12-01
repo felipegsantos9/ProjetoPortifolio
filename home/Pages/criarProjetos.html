@@ -31,8 +31,12 @@
                 <label for="nome">Nome do Projeto:</label>
                 <input type="text" id="nome" name="nome" required>
 
-                <label for="imagem">Imagem ou vídeo (até 1,5 MB):</label>
-                <input type="file" id="imagem" name="imagem" accept="image/*,video/*">
+                <label for="imagem" class="upload-box">
+                    <span>Escolher imagem</span>
+                    <input type="file" id="inputImagem" accept="image/*" hidden />
+                    <img id="preview" src="" alt="Pré-visualização da imagem" class="preview-img" hidden />
+                </label>
+
 
                 <label for="descricao">Descrição:</label>
                 <textarea id="descricao" name="descricao" required></textarea>
@@ -43,6 +47,8 @@
                 <label for="turma">Turma:</label>
                 <select id="turma" name="turma" required>
                     <option value="">Selecione uma turma</option>
+                    <Option value="turma1">1DTM</Option>
+                    <Option value="turma2">2DTM</Option>
                 </select>
 
                 <label for="alunos">Alunos (separe por vírgula):</label>

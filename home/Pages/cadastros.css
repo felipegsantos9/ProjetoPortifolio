@@ -1,7 +1,7 @@
 label {
 	display: block;
 	margin: 15px 0 6px;
-	color: #4B1F6F;
+	color: #8A6F63;
 	font-size: 15px;
 	font-weight: 600;
 }
@@ -13,11 +13,11 @@ textarea {
 	width: 100%;
 	min-height: 45px;
 	padding: 11px 13px;
-	border: 1px solid #C6B6DD;
+	border: 1px solid #BE9F81;
 	border-radius: 8px;
 	outline: none;
-	background: #FFFFFF;
-	color: #2A123F;
+	background: #FDF7EB;
+	color: #554F4B;
 	font: inherit;
 	transition: border-color 0.2s, box-shadow 0.2s;
 }
@@ -26,7 +26,7 @@ input[type="file"] {
 	display: block;
 	width: 100%;
 	padding: 8px 0;
-	color: #2A123F;
+	color: #554F4B;
 	font: inherit;
 }
 
@@ -38,8 +38,8 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-	border-color: #4B1F6F;
-	box-shadow: 0 0 0 3px #9C86B944;
+	border-color: #D5A45F;
+	box-shadow: 0 0 0 3px #F6D36966;
 }
 
 .aviso {
@@ -50,9 +50,27 @@ textarea:focus {
 }
 
 .aviso.ok {
-	color: #1F6B3A;
+	color: #56804F;
 }
 
 .aviso.erro {
-	color: #A3202F;
+	color: #B65F60;
+}
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px dashed #888;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.preview-img {
+  width: 240px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
 }

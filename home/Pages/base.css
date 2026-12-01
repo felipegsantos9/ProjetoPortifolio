@@ -8,9 +8,9 @@ body {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	color: #F1EDF7;
+	color: #554F4B;
 	font-family: "Segoe UI", Arial, sans-serif;
-	background: linear-gradient(135deg, #2A123F, #4B1F6F 45%, #9C86B9 78%, #C6B6DD);
+	background: linear-gradient(135deg, #F6D369, #F4C664 45%, #FCD7BA 78%, #F8E3D8);
 }
 
 header {
@@ -23,6 +23,7 @@ header h1 {
 	margin: 0 0 18px;
 	font-family: Georgia, serif;
 	font-size: 32px;
+	color: #554F4B;
 }
 
 .menu {
@@ -44,23 +45,23 @@ header h1 {
 }
 
 a {
-	color: #F4EDF9EB;
+	color: #8A6F63;
 	font-weight: 600;
 	font-style: italic;
 	text-decoration: none;
-	text-shadow: 0 1px 2px #0000004D;
+	text-shadow: 0 1px 2px #8A6F6333;
 	transition: color 0.2s ease;
 }
 
 a:hover,
 a:focus-visible {
-	color: #FFFFFF;
+	color: #554F4B;
 	text-decoration: underline;
 }
 
 .menu a[aria-current="page"] {
 	text-decoration: underline;
-	color: #FFFFFF;
+	color: #554F4B;
 }
 
 main {
@@ -74,11 +75,11 @@ main {
 	width: 100%;
 	max-width: 460px;
 	padding: 30px;
-	border: 1px solid #FFFFFF80;
+	border: 1px solid #FFFFFF99;
 	border-radius: 18px;
-	background: #F1EDF7;
-	color: #2A123F;
-	box-shadow: 0 20px 55px #16092366;
+	background: #FDF7EB;
+	color: #554F4B;
+	box-shadow: 0 20px 55px #8A6F6333;
 }
 
 .card h2 {
@@ -88,7 +89,7 @@ main {
 }
 
 .card a {
-	color: #4B1F6F;
+	color: #A17B55;
 	text-shadow: none;
 }
 
@@ -108,12 +109,12 @@ button {
 	min-height: 46px;
 	margin-top: 22px;
 	padding: 11px 18px;
-	background: #4B1F6F;
-	color: #F1EDF7;
+	background: #F4C664;
+	color: #554F4B;
 }
 
 .btn:hover {
-	background: #2A123F;
+	background: #F6D369;
 	transform: translateY(-1px);
 }
 
@@ -121,13 +122,13 @@ button {
 
 .btn-voltar {
 	padding: 8px 16px;
-	background: #FFFFFF26;
-	color: #F1EDF7;
-	border: 1px solid #FFFFFF55;
+	background: #FDF7EB;
+	color: #8A6F63;
+	border: 1px solid #BE9F81;
 }
 
 .btn-voltar:hover {
-	background: #FFFFFF40;
+	background: #F8E3D8;
 }
 
 @media (max-width: 520px) {

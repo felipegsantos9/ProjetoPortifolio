@@ -6,12 +6,12 @@
 .projeto section + section {
 	margin-top: 26px;
 	padding-top: 22px;
-	border-top: 1px solid #C6B6DD;
+	border-top: 1px solid #F1D6C2;
 }
 
 .projeto h3 {
 	margin: 0 0 10px;
-	color: #4B1F6F;
+	color: #8A6F63;
 	font-family: Georgia, serif;
 	font-size: 20px;
 }
@@ -38,9 +38,10 @@
 	margin: 0 0 6px;
 	font-family: Georgia, serif;
 	font-size: 26px;
+	color: #554F4B;
 }
 
 .sub {
 	margin: 0 0 22px;
-	color: #6B5A85;
+	color: #A17B55;
 }

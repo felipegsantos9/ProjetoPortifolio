@@ -6,8 +6,8 @@ body {
 	min-height: 100vh;
 	margin: 0;
 	font-family: Arial, sans-serif;
-	color: #E9DFF0;
-	background: linear-gradient(135deg, #2A123F, #4B1F6F 45%, #9C86B9 78%, #C6B6DD);
+	color: #554F4B;
+	background: linear-gradient(135deg, #F6D369, #F4C664 45%, #FCD7BA 78%, #F8E3D8);
 }
 
 .container {
@@ -34,7 +34,7 @@ body {
 	max-width: 60%;
 	margin: 0 auto 18px;
 	border-radius: 12px;
-	filter: drop-shadow(0 10px 18px #00000040);
+	filter: drop-shadow(0 10px 18px #8A6F6340);
 }
 
 h1 {
@@ -43,15 +43,16 @@ h1 {
 	font-size: 32px;
 	letter-spacing: 3px;
 	text-transform: uppercase;
+	color: #554F4B;
 }
 
 .login {
 	width: 100%;
 	padding: 30px;
-	border: 1px solid #FFFFFF2E;
+	border: 1px solid #FFFFFF80;
 	border-radius: 18px;
-	background: #1F1628D1;
-	box-shadow: 0 20px 55px #16092366;
+	background: #FDF7EBE8;
+	box-shadow: 0 20px 55px #8A6F6333;
 	backdrop-filter: blur(6px);
 }
 
@@ -60,6 +61,7 @@ h1 {
 	font-family: Georgia, serif;
 	font-size: 21px;
 	text-align: center;
+	color: #554F4B;
 }
 
 .campo {
@@ -73,33 +75,34 @@ h1 {
 	font-weight: bold;
 	letter-spacing: 1px;
 	text-transform: uppercase;
+	color: #8A6F63;
 }
 
 .campo input {
 	width: 100%;
 	min-height: 46px;
 	padding: 12px 14px;
-	border: 1px solid #FFFFFF40;
+	border: 1px solid #BE9F81;
 	border-radius: 8px;
 	outline: none;
-	background: #FFFFFF1F;
-	color: #FFFFFF;
+	background: #FFFFFFB3;
+	color: #554F4B;
 	font: inherit;
 }
 
 .campo input::placeholder {
-	color: #FFFFFF99;
+	color: #BE9F81;
 }
 
 .campo input:focus {
-	border-color: #FFFFFF99;
-	box-shadow: 0 0 0 3px #FFFFFF26;
+	border-color: #D5A45F;
+	box-shadow: 0 0 0 3px #F6D36966;
 }
 
 .erro {
 	min-height: 20px;
 	margin: 0 0 4px;
-	color: #FFB4BD;
+	color: #B65F60;
 	font-size: 15px;
 	font-weight: bold;
 }
@@ -111,18 +114,18 @@ h1 {
 	padding: 14px;
 	border: none;
 	border-radius: 8px;
-	background: linear-gradient(135deg, #C6B6DD, #FFFFFF);
-	color: #2A123F;
+	background: linear-gradient(135deg, #F4C664, #F6D369);
+	color: #554F4B;
 	font: inherit;
 	font-weight: bold;
 	font-size: 15px;
 	letter-spacing: 1px;
 	text-transform: uppercase;
 	cursor: pointer;
-	box-shadow: 0 12px 18px #2B183D40;
+	box-shadow: 0 12px 18px #8A6F6340;
 }
 
 .login-btn:hover {
 	transform: translateY(-1px);
-	box-shadow: 0 16px 22px #2B183D59;
+	box-shadow: 0 16px 22px #8A6F6359;
 }
